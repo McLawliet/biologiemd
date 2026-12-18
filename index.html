@@ -122,6 +122,18 @@ const olympicData = {
       }
     },
     2023: {
+      municipiu: {
+        links: [
+          ['Subiect', [
+            ['p. 1', 'files/photo_5258109649548945764_w.jpg'],
+            ['p. 2', 'files/photo_5258109649548945765_w.jpg'],
+            ['p. 3', 'files/photo_5258109649548945766_w.jpg'],
+            ['p. 4', 'files/photo_5258109649548945767_w.jpg'],
+            ['p. 5', 'files/photo_5258109649548945768_w.jpg']
+          ]]
+        ],
+        barem: 'files/Biologie_9_barem_Ro.pdf'
+      },
       republica: {
         subiect: 'https://ance.gov.md/sites/default/files/ol23_bio_9_teorie_ro.pdf',
         barem:   'https://ance.gov.md/sites/default/files/ol23_bio_barem_9.pdf'
@@ -148,7 +160,10 @@ const olympicData = {
       }
     },
     2026: {
-      municipiu: { subiect: 'files/omb_09_26_ro (1).pdf' },
+      municipiu: {
+        subiect: 'files/omb_09_26_ro (1).pdf',
+        barem: 'files/Clasa_9_barem.pdf'
+      },
       republica: { subiect: 'https://ance.gov.md/sites/default/files/biologie_publicare.zip' }
     }
   },
@@ -309,12 +324,7 @@ const unclassifiedTests = [
   { title: 'Test 3', subiect: 'files/Nesortat_Test_3.pdf' },
   { title: 'Test 4', subiect: 'files/Nesortat_Test_4.pdf' },
   { title: 'Test 5', subiect: 'files/Nesortat_Test_5.pdf' },
-  { title: 'Test 6 (imagine, p. 37–50)', subiect: 'files/Nesortat_Test_6.jpg' },
-  { title: 'Fotografie suplimentară 1', subiect: 'files/photo_5258109649548945764_w.jpg' },
-  { title: 'Fotografie suplimentară 2', subiect: 'files/photo_5258109649548945765_w.jpg' },
-  { title: 'Fotografie suplimentară 3', subiect: 'files/photo_5258109649548945766_w.jpg' },
-  { title: 'Fotografie suplimentară 4', subiect: 'files/photo_5258109649548945767_w.jpg' },
-  { title: 'Fotografie suplimentară 5', subiect: 'files/photo_5258109649548945768_w.jpg' }
+  { title: 'Test 6 (imagine, p. 37–50)', subiect: 'files/Nesortat_Test_6.jpg' }
 ];
 
 // Handout-uri: adaugă { title: '...', file: 'files/nume.pdf' }. Fără 'file' apare ca "în pregătire".
